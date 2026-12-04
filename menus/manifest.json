@@ -1,7 +1,7 @@
 {
     "schemaVersion":  1,
-    "version":  "2026-11-30T19:03:18.314750Z",
-    "generatedAt":  "2026-11-30T19:03:18.314750Z",
+    "version":  "2026-12-04T07:56:48.494011Z",
+    "generatedAt":  "2026-12-04T07:56:48.494011Z",
     "files":  {
                   "ladies_vegAndNonVeg_2026-10":  {
                                                       "version":  "2026-10-18T07:38:50.912919Z",
@@ -52,6 +52,16 @@
                                                "version":  "2026-11-30T19:03:18.347191Z",
                                                "url":  "mens_special_2026-12.json",
                                                "sha256":  "aa4cdff9428ab16a7c2dc53b9d4ecfe713f9fadd7f2ddb79928622d7b93cf196"
-                                           }
+                                           },
+                  "ladies_vegAndNonVeg_2026-12":  {
+                                                      "version":  "2026-12-04T07:56:48.495011Z",
+                                                      "url":  "ladies_vegAndNonVeg_2026-12.json",
+                                                      "sha256":  "0b3c20d96ac87a498758250e02b52b43759f50407f555d56890a3a6ab6d35b7b"
+                                                  },
+                  "ladies_special_2026-12":  {
+                                                 "version":  "2026-12-04T07:56:48.536128Z",
+                                                 "url":  "ladies_special_2026-12.json",
+                                                 "sha256":  "2fd5d2cf9b99d8e6874060edcd4851e9bc4349d2ac75525ca848781afa2a2d0d"
+                                             }
               }
 }
